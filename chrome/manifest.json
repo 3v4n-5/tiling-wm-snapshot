@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "tiling-wm",
+  "version": "1.0",
+  "description": "Opens Chrome windows where tiling-wm asks, in the space you are on.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAl6mxUEOD7PVlmHDH+7id6A5Qv/3fv/6j0RWQPvJvD3kYsi9OLQS238br6vtderIKC0YlJe2t9n9EWadH5GiTFbXfxFiZ1NcyvN/YB5PKL4KZ+xcdvIVSjLGgqiNBLWP8QpnoTYseTR+G1XGIpbIypGguDhVeoRxtSWd2N4BH4+J1OUq7AyjVD6wMaYHYw4XgKuC/k35ObZDNXVKaLxe06ZLnMe573cC50iH/Ch/2qeHAioaHi8BZY4Kw3nGIn3NzWb6nJZLnKCBrWMJ6S4LVteqt5TsCKwjUv+nUjYDmOqODcAs0aaREAJXLPcqULgyB6ywwNetopE/K4kt/0diPyQIDAQAB",
+  "permissions": ["nativeMessaging"],
+  "background": { "service_worker": "background.js" }
+}
